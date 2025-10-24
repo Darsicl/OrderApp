@@ -1,0 +1,17 @@
+D:\Programm\Project\scorp\source\repos\OrderAplication.Date.MSSQL\bin\Debug\net9.0\OrderAplication.Date.MSSQL.deps.json
+D:\Programm\Project\scorp\source\repos\OrderAplication.Date.MSSQL\bin\Debug\net9.0\OrderAplication.Date.MSSQL.runtimeconfig.json
+D:\Programm\Project\scorp\source\repos\OrderAplication.Date.MSSQL\bin\Debug\net9.0\OrderAplication.Date.MSSQL.dll
+D:\Programm\Project\scorp\source\repos\OrderAplication.Date.MSSQL\bin\Debug\net9.0\OrderAplication.Date.MSSQL.pdb
+D:\Programm\Project\scorp\source\repos\OrderAplication.Date.MSSQL\bin\Debug\net9.0\OrderAplication.Entities.dll
+D:\Programm\Project\scorp\source\repos\OrderAplication.Date.MSSQL\bin\Debug\net9.0\OrderAplication.Entities.pdb
+D:\Programm\Project\scorp\source\repos\OrderAplication.Date.MSSQL\obj\Debug\net9.0\OrderAplication.Date.MSSQL.csproj.AssemblyReference.cache
+D:\Programm\Project\scorp\source\repos\OrderAplication.Date.MSSQL\obj\Debug\net9.0\OrderAplication.Date.MSSQL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programm\Project\scorp\source\repos\OrderAplication.Date.MSSQL\obj\Debug\net9.0\OrderAplication.Date.MSSQL.AssemblyInfoInputs.cache
+D:\Programm\Project\scorp\source\repos\OrderAplication.Date.MSSQL\obj\Debug\net9.0\OrderAplication.Date.MSSQL.AssemblyInfo.cs
+D:\Programm\Project\scorp\source\repos\OrderAplication.Date.MSSQL\obj\Debug\net9.0\OrderAplication.Date.MSSQL.csproj.CoreCompileInputs.cache
+D:\Programm\Project\scorp\source\repos\OrderAplication.Date.MSSQL\obj\Debug\net9.0\OrderApl.068A4CC1.Up2Date
+D:\Programm\Project\scorp\source\repos\OrderAplication.Date.MSSQL\obj\Debug\net9.0\OrderAplication.Date.MSSQL.dll
+D:\Programm\Project\scorp\source\repos\OrderAplication.Date.MSSQL\obj\Debug\net9.0\refint\OrderAplication.Date.MSSQL.dll
+D:\Programm\Project\scorp\source\repos\OrderAplication.Date.MSSQL\obj\Debug\net9.0\OrderAplication.Date.MSSQL.pdb
+D:\Programm\Project\scorp\source\repos\OrderAplication.Date.MSSQL\obj\Debug\net9.0\OrderAplication.Date.MSSQL.genruntimeconfig.cache
+D:\Programm\Project\scorp\source\repos\OrderAplication.Date.MSSQL\obj\Debug\net9.0\ref\OrderAplication.Date.MSSQL.dll

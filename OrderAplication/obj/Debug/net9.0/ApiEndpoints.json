@@ -1,0 +1,86 @@
+[
+  {
+    "ContainingType": "OrderAplication.Controllers.TradeController",
+    "Method": "CreateBuyOrder",
+    "RelativePath": "Trade/buy",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "buyOrderRequest",
+        "Type": "OrderAplication.Entities.DTO.BuyOrderRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OrderAplication.Controllers.TradeController",
+    "Method": "GetBuyOrders",
+    "RelativePath": "Trade/buy-orders",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OrderAplication.Controllers.TradeController",
+    "Method": "GetCompanyProfile",
+    "RelativePath": "Trade/company-profile/{stockSymbol}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "stockSymbol",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OrderAplication.Controllers.TradeController",
+    "Method": "CreateSellOrder",
+    "RelativePath": "Trade/sell",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sellOrderRequest",
+        "Type": "OrderAplication.Entities.DTO.SellOrderRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OrderAplication.Controllers.TradeController",
+    "Method": "GetSellOrders",
+    "RelativePath": "Trade/sell-orders",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OrderAplication.Controllers.TradeController",
+    "Method": "GetStockByQuote",
+    "RelativePath": "Trade/stock-quote/{stockSymbol}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "stockSymbol",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

@@ -1,0 +1,12 @@
+D:\Programm\Project\scorp\source\repos\OrderAplication.Entities\bin\Debug\net9.0\OrderAplication.Entities.deps.json
+D:\Programm\Project\scorp\source\repos\OrderAplication.Entities\bin\Debug\net9.0\OrderAplication.Entities.dll
+D:\Programm\Project\scorp\source\repos\OrderAplication.Entities\bin\Debug\net9.0\OrderAplication.Entities.pdb
+D:\Programm\Project\scorp\source\repos\OrderAplication.Entities\obj\Debug\net9.0\OrderAplication.Entities.csproj.AssemblyReference.cache
+D:\Programm\Project\scorp\source\repos\OrderAplication.Entities\obj\Debug\net9.0\OrderAplication.Entities.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programm\Project\scorp\source\repos\OrderAplication.Entities\obj\Debug\net9.0\OrderAplication.Entities.AssemblyInfoInputs.cache
+D:\Programm\Project\scorp\source\repos\OrderAplication.Entities\obj\Debug\net9.0\OrderAplication.Entities.AssemblyInfo.cs
+D:\Programm\Project\scorp\source\repos\OrderAplication.Entities\obj\Debug\net9.0\OrderAplication.Entities.csproj.CoreCompileInputs.cache
+D:\Programm\Project\scorp\source\repos\OrderAplication.Entities\obj\Debug\net9.0\OrderAplication.Entities.dll
+D:\Programm\Project\scorp\source\repos\OrderAplication.Entities\obj\Debug\net9.0\refint\OrderAplication.Entities.dll
+D:\Programm\Project\scorp\source\repos\OrderAplication.Entities\obj\Debug\net9.0\OrderAplication.Entities.pdb
+D:\Programm\Project\scorp\source\repos\OrderAplication.Entities\obj\Debug\net9.0\ref\OrderAplication.Entities.dll

@@ -1,0 +1,327 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02CA2825-61AE-4151-8378-761D1F77AA82}|..\\OrderAplication.Date.MSSQL\\OrderAplication.Date.MSSQL.csproj|d:\\programm\\project\\scorp\\source\\repos\\orderaplication.date.mssql\\migrations\\20251022173614_newdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E66B9EE-9D9C-4EA4-876E-BD3F8B04D03B}|..\\OrderAplication.Entities\\OrderAplication.Entities.csproj|d:\\programm\\project\\scorp\\source\\repos\\orderaplication.entities\\models\\buyorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79F85016-2765-49B2-9B71-9C05AB9EDE97}|..\\OrderAplication.Service\\OrderAplication.Service.csproj|d:\\programm\\project\\scorp\\source\\repos\\orderaplication.service\\dto\\sellorderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79F85016-2765-49B2-9B71-9C05AB9EDE97}|..\\OrderAplication.Service\\OrderAplication.Service.csproj|d:\\programm\\project\\scorp\\source\\repos\\orderaplication.service\\services\\stocksservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79F85016-2765-49B2-9B71-9C05AB9EDE97}|..\\OrderAplication.Service\\OrderAplication.Service.csproj|d:\\programm\\project\\scorp\\source\\repos\\orderaplication.service\\interfaces\\istocksservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79F85016-2765-49B2-9B71-9C05AB9EDE97}|..\\OrderAplication.Service\\OrderAplication.Service.csproj|d:\\programm\\project\\scorp\\source\\repos\\orderaplication.service\\services\\finnhubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E66B9EE-9D9C-4EA4-876E-BD3F8B04D03B}|..\\OrderAplication.Entities\\OrderAplication.Entities.csproj|d:\\programm\\project\\scorp\\source\\repos\\orderaplication.entities\\models\\sellorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79F85016-2765-49B2-9B71-9C05AB9EDE97}|..\\OrderAplication.Service\\OrderAplication.Service.csproj|d:\\programm\\project\\scorp\\source\\repos\\orderaplication.service\\dto\\sellorderresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79F85016-2765-49B2-9B71-9C05AB9EDE97}|..\\OrderAplication.Service\\OrderAplication.Service.csproj|d:\\programm\\project\\scorp\\source\\repos\\orderaplication.service\\dto\\buyorderresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79F85016-2765-49B2-9B71-9C05AB9EDE97}|..\\OrderAplication.Service\\OrderAplication.Service.csproj|d:\\programm\\project\\scorp\\source\\repos\\orderaplication.service\\dto\\buyorderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40C76BD6-F3B6-488F-8219-DFB7738FC5B2}|OrderAplication.csproj|d:\\programm\\project\\scorp\\source\\repos\\orderaplication\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{40C76BD6-F3B6-488F-8219-DFB7738FC5B2}|OrderAplication.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40C76BD6-F3B6-488F-8219-DFB7738FC5B2}|OrderAplication.csproj|d:\\programm\\project\\scorp\\source\\repos\\orderaplication\\controllers\\tradecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40C76BD6-F3B6-488F-8219-DFB7738FC5B2}|OrderAplication.csproj|solutionrelative:controllers\\tradecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40C76BD6-F3B6-488F-8219-DFB7738FC5B2}|OrderAplication.csproj|d:\\programm\\project\\scorp\\source\\repos\\orderaplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40C76BD6-F3B6-488F-8219-DFB7738FC5B2}|OrderAplication.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\scorp\\AppData\\Roaming\\Microsoft\\UserSecrets\\cf94996b-e1d4-44d6-916c-8a8d3a41d0ee\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79F85016-2765-49B2-9B71-9C05AB9EDE97}|..\\OrderAplication.Service\\OrderAplication.Service.csproj|d:\\programm\\project\\scorp\\source\\repos\\orderaplication.service\\interfaces\\ifinnhubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79F85016-2765-49B2-9B71-9C05AB9EDE97}|..\\OrderAplication.Service\\OrderAplication.Service.csproj|d:\\programm\\project\\scorp\\source\\repos\\orderaplication.service\\orderaplication.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E66B9EE-9D9C-4EA4-876E-BD3F8B04D03B}|..\\OrderAplication.Entities\\OrderAplication.Entities.csproj|d:\\programm\\project\\scorp\\source\\repos\\orderaplication.entities\\orderaplication.entities.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02CA2825-61AE-4151-8378-761D1F77AA82}|..\\OrderAplication.Date.MSSQL\\OrderAplication.Date.MSSQL.csproj|d:\\programm\\project\\scorp\\source\\repos\\orderaplication.date.mssql\\stockmarketdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40C76BD6-F3B6-488F-8219-DFB7738FC5B2}|OrderAplication.csproj|d:\\programm\\project\\scorp\\source\\repos\\orderaplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{40C76BD6-F3B6-488F-8219-DFB7738FC5B2}|OrderAplication.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02CA2825-61AE-4151-8378-761D1F77AA82}|..\\OrderAplication.Date.MSSQL\\OrderAplication.Date.MSSQL.csproj|d:\\programm\\project\\scorp\\source\\repos\\orderaplication.date.mssql\\migrations\\20251022131532_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251022173614_NewDate.cs",
+              "DocumentMoniker": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Date.MSSQL\\Migrations\\20251022173614_NewDate.cs",
+              "RelativeDocumentMoniker": "..\\OrderAplication.Date.MSSQL\\Migrations\\20251022173614_NewDate.cs",
+              "ToolTip": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Date.MSSQL\\Migrations\\20251022173614_NewDate.cs",
+              "RelativeToolTip": "..\\OrderAplication.Date.MSSQL\\Migrations\\20251022173614_NewDate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T17:36:15.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StocksService.cs",
+              "DocumentMoniker": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Service\\Services\\StocksService.cs",
+              "RelativeDocumentMoniker": "..\\OrderAplication.Service\\Services\\StocksService.cs",
+              "ToolTip": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Service\\Services\\StocksService.cs",
+              "RelativeToolTip": "..\\OrderAplication.Service\\Services\\StocksService.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAYwJ0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:46:15.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SellOrderRequest.cs",
+              "DocumentMoniker": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Service\\DTO\\SellOrderRequest.cs",
+              "RelativeDocumentMoniker": "..\\OrderAplication.Service\\DTO\\SellOrderRequest.cs",
+              "ToolTip": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Service\\DTO\\SellOrderRequest.cs",
+              "RelativeToolTip": "..\\OrderAplication.Service\\DTO\\SellOrderRequest.cs",
+              "ViewState": "AgIAAAQAAACgMzMzM/MtwBEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T15:55:42.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BuyOrder.cs",
+              "DocumentMoniker": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Entities\\Models\\BuyOrder.cs",
+              "RelativeDocumentMoniker": "..\\OrderAplication.Entities\\Models\\BuyOrder.cs",
+              "ToolTip": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Entities\\Models\\BuyOrder.cs",
+              "RelativeToolTip": "..\\OrderAplication.Entities\\Models\\BuyOrder.cs",
+              "ViewState": "AgIAAAYAAAAoMzMzMzM2wBIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T11:44:56.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FinnhubService.cs",
+              "DocumentMoniker": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Service\\Services\\FinnhubService.cs",
+              "RelativeDocumentMoniker": "..\\OrderAplication.Service\\Services\\FinnhubService.cs",
+              "ToolTip": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Service\\Services\\FinnhubService.cs",
+              "RelativeToolTip": "..\\OrderAplication.Service\\Services\\FinnhubService.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwDkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:44:55.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IStocksService.cs",
+              "DocumentMoniker": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Service\\Interfaces\\IStocksService.cs",
+              "RelativeDocumentMoniker": "..\\OrderAplication.Service\\Interfaces\\IStocksService.cs",
+              "ToolTip": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Service\\Interfaces\\IStocksService.cs",
+              "RelativeToolTip": "..\\OrderAplication.Service\\Interfaces\\IStocksService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:43:19.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SellOrderResponse.cs",
+              "DocumentMoniker": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Service\\DTO\\SellOrderResponse.cs",
+              "RelativeDocumentMoniker": "..\\OrderAplication.Service\\DTO\\SellOrderResponse.cs",
+              "ToolTip": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Service\\DTO\\SellOrderResponse.cs",
+              "RelativeToolTip": "..\\OrderAplication.Service\\DTO\\SellOrderResponse.cs",
+              "ViewState": "AgIAAAMAAAAAIJqZmZmpvwgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T15:22:46.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BuyOrderRequest.cs",
+              "DocumentMoniker": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Service\\DTO\\BuyOrderRequest.cs",
+              "RelativeDocumentMoniker": "..\\OrderAplication.Service\\DTO\\BuyOrderRequest.cs",
+              "ToolTip": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Service\\DTO\\BuyOrderRequest.cs",
+              "RelativeToolTip": "..\\OrderAplication.Service\\DTO\\BuyOrderRequest.cs",
+              "ViewState": "AgIAAAkAAAAwzczMzEwpwBIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T15:01:55.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SellOrder.cs",
+              "DocumentMoniker": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Entities\\Models\\SellOrder.cs",
+              "RelativeDocumentMoniker": "..\\OrderAplication.Entities\\Models\\SellOrder.cs",
+              "ToolTip": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Entities\\Models\\SellOrder.cs",
+              "RelativeToolTip": "..\\OrderAplication.Entities\\Models\\SellOrder.cs",
+              "ViewState": "AgIAAAwAAACANDMzMzMNwBMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T11:56:13.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BuyOrderResponse.cs",
+              "DocumentMoniker": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Service\\DTO\\BuyOrderResponse.cs",
+              "RelativeDocumentMoniker": "..\\OrderAplication.Service\\DTO\\BuyOrderResponse.cs",
+              "ToolTip": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Service\\DTO\\BuyOrderResponse.cs",
+              "RelativeToolTip": "..\\OrderAplication.Service\\DTO\\BuyOrderResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T15:23:07.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IFinnhubService.cs",
+              "DocumentMoniker": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Service\\Interfaces\\IFinnhubService.cs",
+              "RelativeDocumentMoniker": "..\\OrderAplication.Service\\Interfaces\\IFinnhubService.cs",
+              "ToolTip": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Service\\Interfaces\\IFinnhubService.cs",
+              "RelativeToolTip": "..\\OrderAplication.Service\\Interfaces\\IFinnhubService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:40:13.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TradeController.cs",
+              "DocumentMoniker": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication\\Controllers\\TradeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TradeController.cs",
+              "ToolTip": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication\\Controllers\\TradeController.cs",
+              "RelativeToolTip": "Controllers\\TradeController.cs",
+              "ViewState": "AgIAAD0AAADgmZmZmRkowEYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T15:59:47.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-22T16:38:19.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "secrets.json",
+              "DocumentMoniker": "C:\\Users\\scorp\\AppData\\Roaming\\Microsoft\\UserSecrets\\cf94996b-e1d4-44d6-916c-8a8d3a41d0ee\\secrets.json",
+              "ToolTip": "C:\\Users\\scorp\\AppData\\Roaming\\Microsoft\\UserSecrets\\cf94996b-e1d4-44d6-916c-8a8d3a41d0ee\\secrets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-22T14:20:40.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAYMzMzM5MwwA4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T11:38:56.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderAplication.Service.csproj",
+              "DocumentMoniker": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Service\\OrderAplication.Service.csproj",
+              "RelativeDocumentMoniker": "..\\OrderAplication.Service\\OrderAplication.Service.csproj",
+              "ToolTip": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Service\\OrderAplication.Service.csproj",
+              "RelativeToolTip": "..\\OrderAplication.Service\\OrderAplication.Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-22T13:38:13.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderAplication.Entities.csproj",
+              "DocumentMoniker": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Entities\\OrderAplication.Entities.csproj",
+              "RelativeDocumentMoniker": "..\\OrderAplication.Entities\\OrderAplication.Entities.csproj",
+              "ToolTip": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Entities\\OrderAplication.Entities.csproj",
+              "RelativeToolTip": "..\\OrderAplication.Entities\\OrderAplication.Entities.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-22T13:20:58.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20251022131532_Initial.cs",
+              "DocumentMoniker": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Date.MSSQL\\Migrations\\20251022131532_Initial.cs",
+              "RelativeDocumentMoniker": "..\\OrderAplication.Date.MSSQL\\Migrations\\20251022131532_Initial.cs",
+              "ToolTip": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Date.MSSQL\\Migrations\\20251022131532_Initial.cs",
+              "RelativeToolTip": "..\\OrderAplication.Date.MSSQL\\Migrations\\20251022131532_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:15:33.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "StockMarketDbContext.cs",
+              "DocumentMoniker": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Date.MSSQL\\StockMarketDbContext.cs",
+              "RelativeDocumentMoniker": "..\\OrderAplication.Date.MSSQL\\StockMarketDbContext.cs",
+              "ToolTip": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication.Date.MSSQL\\StockMarketDbContext.cs",
+              "RelativeToolTip": "..\\OrderAplication.Date.MSSQL\\StockMarketDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:04:57.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Programm\\Project\\scorp\\source\\repos\\OrderAplication\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAEAAAAgAAAAAIAYwAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-22T12:38:31.347Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
